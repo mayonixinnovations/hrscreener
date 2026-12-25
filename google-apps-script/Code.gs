@@ -20,7 +20,7 @@ const SETTINGS = [
   ['Maybe at', 11, 'Basics score that suggests an interview if time allows'],
   ['Interview date', '2026-12-26', 'Results are due 2 days after this'],
   ['Interviewers', '', 'Google emails that can use the interviewer side, separated by commas'],
-  ['Google client ID', '493632464775-dromfb7lrd7nrqqub473iqii60skie3o.apps.googleusercontent.com', 'Must match src/config.js'],
+  ['Google client ID', '182122533403-kv3rtccjne190e2gjn631te45j926u98.apps.googleusercontent.com', 'Must match src/config.js'],
 ];
 
 function setup() {
