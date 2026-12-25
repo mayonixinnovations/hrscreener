@@ -1,0 +1,9 @@
+node_modules
+dist
+*.local
+*.log
+.DS_Store
+.env
+
+# Contains the correct answers. Keep it out of GitHub.
+google-apps-script/Questions.gs
